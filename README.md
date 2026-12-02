@@ -29,35 +29,35 @@ A copy of the result is committed at output/bond_fund_month_end_20251231.xlsx, s
 - Controls:	9 of 9 pass
 
 ## A few choices worth explaining
-- •	NAV uses dirty values. Using clean value would leave accrued interest out of the fund's assets.
-- •	Returns come from NAV per unit, not from the change in NAV. Take a $1.0m fund with 100,000 units at $10.00 and a $100,000 subscription on day one. If NAV ends the month at $1,155,000, NAV per unit is $10.50 and the return is 5.0%. The change in NAV alone would say 15.5%.
-- •	Conventions. DV01 represents the estimated dollar sensitivity of bond value to a 1 basis point (0.01%) change in yield. Exposure weights are calculated using total bond market value. Cash ratios are calculated using NAV.
+- NAV uses dirty values. Using clean value would leave accrued interest out of the fund's assets.
+- Returns come from NAV per unit, not from the change in NAV. Take a $1.0m fund with 100,000 units at $10.00 and a $100,000 subscription on day one. If NAV ends the month at $1,155,000, NAV per unit is $10.50 and the return is 5.0%. The change in NAV alone would say 15.5%.
+- Conventions. DV01 represents the estimated dollar sensitivity of bond value to a 1 basis point (0.01%) change in yield. Exposure weights are calculated using total bond market value. Cash ratios are calculated using NAV.
 
 ## Running it
-Needs Python 3.12 or later. Run everything from the project root.
-bash
-git clone https://github.com/pratikagarwal007/Bond-Fund-Analytics.git
-cd Bond-Fund-Analytics
-python -m venv .venv
-python -m pip install -r requirements.txt
-python run_project.py
-python -m pytest -q
-The reporting date is set at the top of run_project.py. Any month-end in the data works.
-data/            input CSVs (fictional)
-source/          one module per stage: valuation, nav, performance, risk,
+Needs Python 3.12 or later. Run everything from the project root.  
+bash  
+git clone https://github.com/pratikagarwal007/Bond-Fund-Analytics.git  
+cd Bond-Fund-Analytics  
+python -m venv .venv  
+python -m pip install -r requirements.txt  
+python run_project.py  
+python -m pytest -q  
+The reporting date is set at the top of run_project.py. Any month-end in the data works.  
+data/            input CSVs (fictional)  
+source/          one module per stage: valuation, nav, performance, risk,  
                  exposures, liquidity, controls, reporting
-tests/           unit tests
-output/          generated Excel pack
-run_project.py   runs everything
+tests/           unit tests  
+output/          generated Excel pack  
+run_project.py   runs everything  
 
 ## Tests
 There are two unit tests, one for dirty market value and one for NAV with unit issuance. The rest is checked at run time by the controls, not by tests, so coverage is thin.
 
 ## What it doesn't do
-•	Price bonds from cash flows or a curve. Yield, duration, convexity, spread duration and liquidity class are inputs that the code aggregates and reconciles.
-•	Interest rate scenarios. Estimates the impact of a 50bp decrease in yields using duration and convexity. It does not recalculate bond prices using revised yields and cash flows.
-•	Model dealing properly. Flows are a single start-of-month assumption, with one currency, one unit class and no fees.
-•	Style the workbook. It is plain tables, with date formatting only.
+- Price bonds from cash flows or a curve. Yield, duration, convexity, spread duration and liquidity class are inputs that the code aggregates and reconciles.
+- Interest rate scenarios. Estimates the impact of a 50bp decrease in yields using duration and convexity. It does not recalculate bond prices using revised yields and cash flows.
+- Model dealing properly. Flows are a single start-of-month assumption, with one currency, one unit class and no fees.
+-	Style the workbook. It is plain tables, with date formatting only.
 
 ## Author
 Pratik Agarwal, CFA Level III cleared | linkedin.com/in/pratik-agarwal-a78446182 | pratik.agarwal8@gmail.com
