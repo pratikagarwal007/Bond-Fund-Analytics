@@ -44,7 +44,7 @@ python run_project.py
 python -m pytest -q  
 The reporting date is set at the top of run_project.py. Any month-end in the data works.  
 data/            input CSVs (fictional)  
-source/          one module per stage: valuation, nav, performance, risk,  
+source/          one module per stage: valuation, nav, performance, risk,
                  exposures, liquidity, controls, reporting
 tests/           unit tests  
 output/          generated Excel pack  
