@@ -18,11 +18,11 @@ python run_project.py does the following:
 7.	Writes a 15-tab workbook to output/.
 A copy of the result is committed at output/bond_fund_month_end_20251231.xlsx, so you can look at it without running anything.
 
-## Result for 31 Dec 2025
-NAV / NAV per unit:    $57.69m / 28.4445
-Bond market value (dirty):    $54.60m
-Cash as % of NAV:	5.5%
-Fund vs benchmark, December:  -0.40% vs +0.60%
+**Result for 31 Dec 2025**
+-NAV / NAV per unit:    $57.69m / 28.4445
+-Bond market value (dirty):    $54.60m
+-Cash as % of NAV:	5.5%
+-Fund vs benchmark, December:  -0.40% vs +0.60%
 Modified duration / yield:	3.30 years / 4.63%
 DV01:	$18,015 for every 1bp rise in yields
 Estimated move for -50bp:  +1.65%, about +$0.9m
