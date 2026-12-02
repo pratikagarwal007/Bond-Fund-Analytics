@@ -1,0 +1,13 @@
+bond_id,issuer,sector,country,currency,rating,coupon_rate,maturity_date,modified_duration,convexity,spread_duration,liquidity_class
+BOND001,US Treasury 2027,Government,United States,USD,AAA,4.0,2027-06-30,1.45,0.035,1.4,High
+BOND002,US Treasury 2029,Government,United States,USD,AAA,3.75,2029-11-15,3.25,0.135,3.2,High
+BOND003,US Treasury 2031,Government,United States,USD,AAA,4.25,2031-08-15,5.1,0.31,5.0,High
+BOND004,Northstar Bank 2028,Financials,United States,USD,A,5.1,2028-03-15,2.1,0.06,2.0,Medium
+BOND005,Cedar Utilities 2030,Utilities,United States,USD,BBB,5.5,2030-09-01,3.8,0.17,3.6,Medium
+BOND006,Atlas Telecom 2029,Telecom,United States,USD,BBB,6.0,2029-05-01,2.75,0.095,2.6,Medium
+BOND007,Meridian Industrials 2032,Industrials,United States,USD,A,4.9,2032-02-01,5.25,0.33,5.0,Medium
+BOND008,Pioneer Energy 2027,Energy,United States,USD,BB,7.0,2027-10-01,0.95,0.012,0.85,Low
+BOND009,Harbor Consumer 2033,Consumer,United States,USD,BBB,5.8,2033-04-15,5.7,0.39,5.4,Low
+BOND010,Summit Healthcare 2028,Healthcare,United States,USD,A,4.7,2028-12-01,1.85,0.05,1.75,Medium
+BOND011,River Infrastructure 2035,Infrastructure,United States,USD,BBB,6.2,2035-07-01,6.4,0.5,6.0,Low
+BOND012,Oak Financial 2030,Financials,United States,USD,A,5.25,2030-01-15,3.3,0.13,3.1,Medium
