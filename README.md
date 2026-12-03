@@ -31,7 +31,7 @@ A copy of the result is committed at output/bond_fund_month_end_20251231.xlsx, s
 ## A few choices worth explaining
 - NAV uses dirty values. Using clean value would leave accrued interest out of the fund's assets.
 - Returns come from NAV per unit, not from the change in NAV. Take a $1.0m fund with 100,000 units at $10.00 and a $100,000 subscription on day one. If NAV ends the month at $1,155,000, NAV per unit is $10.50 and the return is 5.0%. The change in NAV alone would say 15.5%.
-- Conventions. DV01 represents the estimated dollar sensitivity of bond value to a 1 basis point (0.01%) change in yield. Exposure weights are calculated using total bond market value. Cash ratios are calculated using NAV.
+- Conventions - DV01 represents the estimated dollar sensitivity of bond value to a 1 basis point (0.01%) change in yield. Exposure weights are calculated using total bond market value. Cash ratios are calculated using NAV.
 
 ## Running it
 Needs Python 3.12 or later. Run everything from the project root.  
